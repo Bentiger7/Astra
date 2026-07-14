@@ -1,0 +1,6 @@
+{
+  "name": "Astra",
+  "description": "Astra - A mobile-first, privacy-focused AI assistant featuring local memory, audio synthesis, task planning, files storage, research agents, and voice activation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
